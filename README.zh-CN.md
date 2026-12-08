@@ -42,6 +42,10 @@ Astroflora 2 是一个虚拟植物实验室。在受航天研究启发的模拟�
 - **开放格式**——结果应能在其他研究工具中使用
 - **沉静的界面**——柔和的色彩，留出思考的空间
 
+## 🙏 基于开放成果
+
+感谢 [Three.js](https://github.com/mrdoob/three.js) 让我们能够以三维方式呈现植物及其生长舱，也感谢 [React](https://github.com/facebook/react) 与 [TypeScript](https://github.com/microsoft/TypeScript) 支撑起整个界面。更多影响我们工作的开放成果：[我们向谁学习 →](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/blob/main/WHO-WE-LEARN-FROM.zh-CN.md)
+
 ## 💬 想法与问题
 
 更新将发布在本页。欢迎提出想法与问题——可随时提交 [GitHub Issue](https://github.com/A-I-Ethic-Dialogue/astroflora-2/issues)。

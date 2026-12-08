@@ -42,6 +42,10 @@ The idea is to look at one plant on all six scales at once and to make the links
 - **Open formats** — results should be usable in other research tools
 - **A calm interface** — quiet colours, room to think
 
+## 🙏 Built on open work
+
+Thank you to [Three.js](https://github.com/mrdoob/three.js), which lets us show the plant and its growth chamber in 3D, and to [React](https://github.com/facebook/react) and [TypeScript](https://github.com/microsoft/TypeScript), which carry the interface. More people whose open work shapes ours: [Who we learn from →](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/blob/main/WHO-WE-LEARN-FROM.md)
+
 ## 💬 Ideas & questions
 
 Updates will appear on this page. Ideas and questions are welcome — feel free to [open an issue](https://github.com/A-I-Ethic-Dialogue/astroflora-2/issues).
