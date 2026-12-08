@@ -19,7 +19,7 @@
 ## 🔭 一株植物，六个视角
 
 <p align="center">
-  <img src="assets/astroflora-2-levels.svg" alt="生长舱中的一株薰衣草，周围是同一模拟植株的六个编号视角" width="100%">
+  <img src="assets/astroflora-2-levels.svg" alt="生长舱中的一株薰衣草，周围有六个带编号的示意图，展示同一株模拟植物的六个观察层级。" width="100%">
 </p>
 
 | | 视角 |
