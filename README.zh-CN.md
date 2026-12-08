@@ -6,7 +6,7 @@
 
 # Astroflora 2 · 植物实验室
 
-**一个面向狭叶薰衣草（*Lavandula angustifolia*）的虚拟学习与研究实验室，置于受航天启发的封闭式生物反应器中。**
+**Astroflora 2 是一个虚拟植物实验室。在受航天研究启发的模拟生长舱中，你可以探索薰衣草（*Lavandula angustifolia*）如何响应环境变化。**
 
 > 🚧 **开发中。** 本页为早期预览，目前尚无代码或下载——功能、范围与细节仍可能调整。
 
@@ -14,17 +14,24 @@
 
 ## 🌱 构想
 
-当光照、气候乃至重力发生变化时，植物会如何响应？Astroflora 2 旨在让你在仿真中探索这类问题：观察一株植物，改变一个条件，并追踪模型的计算结果——从培养舱一直到细胞。
+当光照、气候乃至重力发生变化时，植物会如何响应？Astroflora 2 旨在让你在仿真中探索这类问题：观察一株植物，改变一个条件，并追踪模型的计算结果——从生长舱一直到细胞。
 
-## 🔭 概念：生命的六个层级
+## 🔭 一株植物，六个视角
 
 <p align="center">
-  <img src="assets/astroflora-2-levels.svg" alt="概念示意图：从生态系统到基因与表观遗传的六个层级，由一条示例因果链相连" width="100%">
+  <img src="assets/astroflora-2-levels.svg" alt="生长舱中的一株薰衣草，周围六个带编号的视镜分别指向它所观察的植物部位" width="100%">
 </p>
 
-核心思路是同时在多个尺度上观察同一株植物——生态系统、个体、组织、细胞、分子与基因——并让它们之间的联系清晰可见。
+| | 视角 |
+|---|---|
+| 01 | 生态系统 |
+| 02 | 个体 |
+| 03 | 组织与器官 |
+| 04 | 细胞 |
+| 05 | 分子层面 |
+| 06 | 基因与表观遗传 |
 
-<sub>示意图中的标注为英文：Ecosystem 生态系统 · Organism 个体 · Tissues & organs 组织与器官 · Cell 细胞 · Molecular level 分子层面 · Genes & epigenetics 基因与表观遗传</sub>
+核心思路是同时从这六个尺度观察同一株植物，并让它们之间的联系清晰可见。
 
 ## 🧭 指导原则
 
@@ -41,7 +48,7 @@
 | 平台 | 桌面端优先 |
 | 代码 | 审阅后发布 |
 
-更新将发布在本页。欢迎提出想法与问题——可随时提交 [GitHub Issue](https://github.com/A-I-Ethic-Dialogue/A-I-Ethic-Dialogue/issues)。
+更新将发布在本页。欢迎提出想法与问题——可随时提交 [GitHub Issue](https://github.com/A-I-Ethic-Dialogue/astroflora-2/issues)。
 
 ---
 
