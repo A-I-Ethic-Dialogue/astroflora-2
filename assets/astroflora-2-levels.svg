@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-labelledby="t d">
   <title id="t">Astroflora 2 — one plant, six perspectives</title>
-  <desc id="d">A lavender plant in a glass growth chamber, surrounded by six numbered lenses: 01 ecosystem, 02 organism, 03 tissues and organs, 04 cell, 05 molecular level, 06 genes and epigenetics. Each lens points to the part of the plant it looks at.</desc>
+  <desc id="d">A lavender plant in a glass growth chamber, surrounded by six numbered views of the same simulated plant: 01 ecosystem, 02 organism, 03 tissues and organs, 04 cell, 05 molecular level, 06 genes and epigenetics.</desc>
   <defs>
     <style>
       .ink{fill:none;stroke:#445C3A;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}

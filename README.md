@@ -22,7 +22,7 @@ How does a plant respond when light, climate or even gravity change? Astroflora 
 ## 🔭 One plant, six perspectives · 一株植物，六个视角
 
 <p align="center">
-  <img src="assets/astroflora-2-levels.svg" alt="A lavender plant in a growth chamber, surrounded by six numbered lenses that each point to the part of the plant they look at" width="100%">
+  <img src="assets/astroflora-2-levels.svg" alt="A lavender plant in a growth chamber, surrounded by six numbered views of the same simulated plant" width="100%">
 </p>
 
 | | Perspective | 视角 |
