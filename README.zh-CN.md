@@ -4,11 +4,13 @@
 
 <p align="center"><a href="README.md"><b>English</b></a> · <b>简体中文</b></p>
 
-# Astroflora 2 · 植物实验室
+# Astroflora 2
 
-**Astroflora 2 是一个虚拟植物实验室。在受航天研究启发的模拟生长舱中，你可以探索薰衣草（*Lavandula angustifolia*）如何响应环境变化。**
+### 植物实验室
 
-> 🚧 **开发中。** 本页为早期预览，目前尚无代码或下载——功能、范围与细节仍可能调整。
+Astroflora 2 是一个虚拟植物实验室。在受航天研究启发的模拟生长舱中，你可以探索薰衣草（*Lavandula angustifolia*）如何响应环境变化。
+
+🚧 早期预览 · 桌面应用开发中
 
 ---
 
@@ -40,16 +42,10 @@
 - **开放格式**——结果应能在其他研究工具中使用
 - **沉静的界面**——柔和的色彩，留出思考的空间
 
-## 📌 状态
-
-| | |
-|---|---|
-| 阶段 | 早期开发 |
-| 平台 | 桌面端优先 |
-| 代码 | 审阅后发布 |
+## 💬 想法与问题
 
 更新将发布在本页。欢迎提出想法与问题——可随时提交 [GitHub Issue](https://github.com/A-I-Ethic-Dialogue/astroflora-2/issues)。
 
 ---
 
-<sub>Astroflora 2 是一个实验性学习项目。此处展示的一切均在持续完善中。</sub>
+<sub>Astroflora 2 是一个实验性学习项目。</sub>

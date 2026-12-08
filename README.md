@@ -4,11 +4,13 @@
 
 <p align="center"><b>English</b> · <a href="README.zh-CN.md"><b>简体中文</b></a></p>
 
-# Astroflora 2 · Plant Lab
+# Astroflora 2
 
-**A virtual plant lab: in a simulated growth chamber inspired by space research, you can explore how true lavender (*Lavandula angustifolia*) responds to changes in its environment.**
+### Plant Lab
 
-> 🚧 **In development.** This page is an early preview. There is no code or download here yet — features, scope and details may still change.
+A virtual plant lab: in a simulated growth chamber inspired by space research, you can explore how true lavender (*Lavandula angustifolia*) responds to changes in its environment.
+
+🚧 Early preview · Desktop app in development
 
 ---
 
@@ -40,16 +42,10 @@ The idea is to look at one plant on all six scales at once and to make the links
 - **Open formats** — results should be usable in other research tools
 - **A calm interface** — quiet colours, room to think
 
-## 📌 Status
-
-| | |
-|---|---|
-| Stage | Early development |
-| Platform | Desktop first |
-| Code | Will be published after review |
+## 💬 Ideas & questions
 
 Updates will appear on this page. Ideas and questions are welcome — feel free to [open an issue](https://github.com/A-I-Ethic-Dialogue/astroflora-2/issues).
 
 ---
 
-<sub>Astroflora 2 is an experimental learning project. Everything shown here is a work in progress.</sub>
+<sub>Astroflora 2 is an experimental learning project.</sub>
